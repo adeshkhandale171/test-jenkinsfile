@@ -1,0 +1,25 @@
+pipeline {
+    agent any 
+    stages {
+         stage('Pull') { 
+            steps {
+               git branch: 'main', url: 'https://github.com/iamtruptimane/CICD-with-AWS-code-services.git'
+            }
+        }
+        stage('Build') { 
+            steps {
+                echo "Build.." 
+            }
+        }
+        stage('Test') { 
+            steps {
+                echo "Test.." 
+            }
+        }
+        stage('Deploy') { 
+            steps {
+                echo "Deploy.." 
+            }
+        }
+    }
+}
